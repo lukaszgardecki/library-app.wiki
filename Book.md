@@ -1,4 +1,4 @@
-# Get all books
+# Get all
 - Request: `GET` `http://localhost:8080/api/v1/books?{page}&{size}`
 - Access: ***ALL***
 - Headers: (not required)
@@ -9,7 +9,7 @@
 - Server responses:
   - **200 OK** - *request was successful, the resource itself is returned as JSON*
 
-# Get a single book
+# Get
 - Request: `GET` `http://localhost:8080/api/v1/books/{bookId}`
 - Access: ***ALL***
 - Headers: (not required)
@@ -21,7 +21,7 @@
   - **400 Bad Request** - *path is wrong, e.g., an ID is not a number*
   - **404 Not Found** - *a resource could not be accessed, e.g., an ID for a resource could not be found*
 
-# Create a book
+# Create
 - Request: `POST` `http://localhost:8080/api/v1/books`
 - Access: ***ADMIN***
 - Headers:
@@ -47,7 +47,7 @@
   - **400 Bad Request** - *a required body is missing*
   - **403 Forbidden** - *the request is not allowed, e.g., the member is not allowed to create new books or is not authenticated*
 
-# Replace a book
+# Replace
 - Request: `PUT` `http://localhost:8080/api/v1/books/{bookId}`
 - Access: ***ADMIN***
 - Headers:
@@ -75,7 +75,7 @@
   - **403 Forbidden** - *the request is not allowed, e.g., the member is not allowed to update a book or is not authenticated*
   - **404 Not Found** - *a resource could not be accessed, e.g., an ID for a resource could not be found*
 
-# Edit a book
+# Edit
 - Request: `PATCH` `http://localhost:8080/api/v1/books/{bookId}`
 - Access: ***ADMIN***
 - Headers:
@@ -103,7 +103,7 @@
   - **403 Forbidden** - *the request is not allowed, e.g., the member is not allowed to update a book or is not authenticated*
   - **404 Not Found** - *a resource could not be accessed, e.g., an ID for a resource could not be found*
 
-# Delete a book
+# Delete
 - Request: `DELETE` `http://localhost:8080/api/v1/books/{bookId}`
 - Access: ***ADMIN***
 - Headers:

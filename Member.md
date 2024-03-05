@@ -1,4 +1,5 @@
-### Register a member:
+Register a member:
+
 - Request: `POST` `http://localhost:8080/api/v1/register`
 - Access: ***ALL***
 - Headers: `none`

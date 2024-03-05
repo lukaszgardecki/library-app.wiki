@@ -12,6 +12,7 @@ Additionally, some operations can only be performed by members with administrato
 - updating and deleting other members
 - updating and managing members' data, e.g. library cards, fees etc.
 - managing book reservations and loans
+- managing payments
 
 Operations that require authentication are secured by the JSON Web Token. Executing a protected operations requires adding an 'Authorization' HTTP header with a generated bearer token to the request. If token is expired, the member must log in again to generate a new one.
 

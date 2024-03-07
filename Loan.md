@@ -71,7 +71,7 @@
     - *the book extension operation is performed after the planned return date*
 
 # Return a book
-- Request: `POST` `http://localhost:8080/api/v1/lendings/return?{bookBarcode}`
+- Request: `PATCH` `http://localhost:8080/api/v1/lendings/return?{bookBarcode}`
 - Access: ***ADMIN***
 - Headers:
   - **Authorization** - contains the bearer token, e.g. `Bearer {token}` (required)

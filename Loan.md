@@ -86,3 +86,17 @@
   - **409 Conflict** - *Occurs in one of the following situations:*
     - *the book has been already reserved by another member*
     - *the book extension operation is performed after the planned return date*
+
+# Report a lost book
+- Request: `POST` `http://localhost:8080/api/v1/lendings/{lendingId}/lost`
+- Access: ***ADMIN***
+- Headers:
+  - **Authorization** - contains the bearer token, e.g. `Bearer {token}` (required)
+- Path params:
+  - `{lendingId}` - id of loan to report
+- Query params: `none`
+- Server responses:
+  - **200 OK** - *request was successful, the resource itself is returned as JSON*
+  - **400 Bad Request** - *path is wrong, e.g., an ID is not a number*
+  - **403 Forbidden** - *the request is not allowed, e.g., the member is not allowed to report a lost books or is not authenticated*
+  - **404 Not Found** - *a resource could not be accessed, e.g., an ID for a resource could not be found*

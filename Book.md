@@ -21,6 +21,15 @@
   - **400 Bad Request** - *path is wrong, e.g., an ID is not a number*
   - **404 Not Found** - *a resource could not be accessed, e.g., an ID for a resource could not be found*
 
+# Get languages
+- Request: `GET` `http://localhost:8080/api/v1/books/languages`
+- Access: ***ALL***
+- Headers: (not required)
+- Path params: `none`
+- Query params: `none`
+- Server responses:
+  - **200 OK** - *request was successful, the resource itself is returned as JSON*
+
 # Create
 - Request: `POST` `http://localhost:8080/api/v1/books`
 - Access: ***ADMIN***
